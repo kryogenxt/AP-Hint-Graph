@@ -1,0 +1,25 @@
+# Creating Graphs
+Anyone from the same multiworld will export the same graph. It doesn't matter which player does it. All that matters is that hint scans are up-to-date, although hints flagged as Found or Avoid are automatically removed.
+
+I had issues adding PyGraphviz to the apworld, so visual rendering is done using external scripts for now. A few scripts are included to make this easier.
+
+All bundled scripts are exported to the [default hint_graph folder](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#hg_folder) on startup. Simply run `/hg_open` to open said folder.
+
+Existing scripts will not be overwritten on start. **You're free to modify any scripts as needed or create your own**.
+For advanced users, you can also copy the graph class from [HintGraph.py](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/HintGraph.py) for extra helper functions.
+
+## Requirements
+1. A general understanding of running CLI commands.
+2. [PyGraphviz](https://pypi.org/project/pygraphviz/). You're free to use any other graph rendering program, but the instructions for the bundled Python scripts are designed for PyGraphviz.
+
+## Making the graph
+1. Export the graph from within the apworld using `/export some_name.json` or `/watch some_name.json`. (Replace with your desired filename.)
+2. Locate the desired script. I'll be using `create_graph.py` but other scripts should work similarly.
+3. Pass the graph into the script in terminal using `python create_graph.py some_name.json -o some_name.png` (Replace with your desired filename.)
+4. If any filenames aren't recognized, be sure to include the full file path. `python "C:\Downloads\create_graph.py" "C:\folder\some_name.json" -o "/tmp/some_name.png"`
+
+## Additonal Options
+- `create_graph_colors.py` is the same script with some colors set instead of the default white background.
+- Use `-h` for the full help menu
+- Use `-t` to set an optional graph title
+- Use `-p`, `-r`, or `-c` to remove nodes you don't want to render. (Optional, but can be useful to clean up larger graphs.)
