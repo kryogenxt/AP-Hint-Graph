@@ -96,7 +96,7 @@ class GraphCommandProcessor(TrackerCommandProcessor):
     
 
     @mark_raw
-    def _cmd_hg_folder(self, arg: str = "") -> None:
+    def _cmd_hg_folder(self) -> None:
         """ Print the default hint graph folder. """
         
         logger.info(f"{HG_FOLDER}")
