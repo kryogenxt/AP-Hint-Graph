@@ -10,11 +10,11 @@ If multiple players use this to graph their hints, you can create hint chains fo
 2. [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) version 0.3.4 or greater.
 3. (Optional) [PyGraphviz](https://pypi.org/project/pygraphviz/) (used for graph rendering)
 
-## [Setup](https://github.com/kryogenxt/AP-Hint-Graph/edit/main/docs/setup.md)
+## Setup
 1. Install Archipelago.
-2. [Install and set up](https://github.com/FarisTheAncient/Archipelago/blob/tracker/worlds/tracker/docs/setup.md) Universal Tracker and make sure the tracker is working for your game. (If Universal Tracker isn't working, then AP Hint Graph will also not work.)
+2. Install and set up Universal Tracker.
 3. Install the latest `hint_graph.apworld` from [Releases](https://github.com/kryogenxt/AP-Hint-Graph/releases).
-4. (Optional) Install PyGraphviz.
+4. [See here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/setup.md) for full setup and game support help.
 
 ## Usage
 - Run `/scan_hints` or `/scan_all` to scan your hints.
