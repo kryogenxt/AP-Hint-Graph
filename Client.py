@@ -138,13 +138,8 @@ class GraphCommandProcessor(TrackerCommandProcessor):
         """
         Toggle preset custom hints. Custom hints are configurable hint groups to graph common item pairs together.
         This is a WIP feature for visual graph cleanup. Proper configurations will come later.
-        *This is a test command and will be removed at a later date.
-
-        Current game list:
-        Pokemon: HMs & Badges (gen 1-4)
-        Hollow Knight: Cloak, Crystal Heart, and Grubs.
-        Zelda: Skulltula & Maiamai
-        Mario 64: Power Stars
+        *This is a test command and will be modified or removed when proper configuration is available.
+        Current game list: Pokemon, Hollow Knight, Zelda, Mario 64
         """
 
         self.ctx.graph_builder.test_custom_hints = not self.ctx.graph_builder.test_custom_hints
