@@ -1,0 +1,12 @@
+# dev folders
+__pycache__/
+build/
+
+# test scripts
+*.sh
+
+# extra files
+*.log
+*.kra
+Makefile
+
