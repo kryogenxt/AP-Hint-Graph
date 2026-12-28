@@ -1,7 +1,7 @@
 # AP Hint Graph Commands
 Note: Because AP Hint Graph uses Universal Tracker, all UT commands are available as well.
 
-## Gui Commands
+## GUI Commands
 ### /scan_hints depth_search=2 max_search=1000 
 - See the [hint scan doc](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md) for more info.
 
@@ -71,56 +71,48 @@ Note: Because AP Hint Graph uses Universal Tracker, all UT commands are availabl
 - Default only prints items with found locations.
 
 ## CLI Commands
-Note: The export and scan commands are designed to be "single run" and exit afterward. Run the GUI commands after startup if you want to run multiple scans or exports.
+Note: The `--scan` and `--export` commands are designed to be "single run" and exit afterward to allow script automation. Run the GUI commands after startup if you want to run multiple scans or exports. The exception is `--watch` which runs continuously and stops automatic exits.
 
-*`/watch` will run continuous exports and avoid the automatic exit.
+Unlisted CLI commands under `--help` work the same as their respective GUI commands under `/help`.
 
 ### --scan
 - Run a single scan with [default settings](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md#scan-settings).
+- Exits after finishing.
 
 ### --scan-depth DEPTH
 - Run a single scan up to this search depth.
+- Exits after finishing.
 
 ### --scan-max MAX_ITEMS
 - Run a single scan up to this number of hint combinations.
+- Exits after finishing.
 
 ### --progression
-- Toggle scanning only for progression hints.
+- Equivalent to [/set_progression](#set_progression-status)
 
 ### --priority
-- Toggle scanning only for priority hints.
+- Equivalent to [/set_priority](#set_priority-status)
 
 ### --all
 - Enable scanning for all hints.
 
 ### --export FILE
-- Export hint graph as a JSON file with plain names.
+- Equivalent to [/export](#export-json_file)
 - Exits after finishing.
 - If a scan was specified, the export will run after the scan.
 
 ### --export-raw FILE
-- Export raw hint graph as a JSON file with Archipelago IDs.
-- _Raw Archipelago IDs should only be used for developers_.
+- Equivalent to [/export_raw](#export_raw-json_file)
 - Exits after finishing.
 - If a scan was specified, the export will run after the scan.
 
 ### --watch FILE
-- Watch the hint graph and export updates to a JSON file.
+- Equivalent to [/watch](#watch-json_file)
 - Prevents `--scan` or `--export` from exiting after finishing.
 
 ### --watch-raw FILE
-- Watch the raw hint graph ids and export updates to a JSON file.
-- _Raw Archipelago IDs should only be used for developers_.
+- Equivalent to [/watch_raw](#watch_raw-json_file)
 - Prevents `--scan` or `--export-raw` from exiting after finishing.
-
-### --custom
-- Test the [preset custom hints](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md#custom-hints).
-
-### --debug
-- Enable debug text. (Currently just lets you see which player sent a graph update.)
-
-### --verbose
-- Enable verbose scan output.
 
 
 
