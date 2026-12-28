@@ -11,6 +11,7 @@ Please make sure your game is [correctly configured for UT](https://github.com/k
   - This can be used to manually add or reset an item for tracking or graphing purposes.
 - Hints marked as Avoid or Found or always ignored.
 - Other settings (non-progression items, non-Priority status, etc) can be individually set per scan.
+- Scans will always attempt to send updates to the multiworld to keep all players up-to-date. An update isn't sent if a scan found no changes.
 
 ## Scan Settings
 ### Depth Search (Default: 2)
