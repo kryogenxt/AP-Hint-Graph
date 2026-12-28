@@ -1,0 +1,3 @@
+networkx>=3.7
+# pygraphviz>=2.0.1
+
