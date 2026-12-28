@@ -95,19 +95,23 @@ Note: The export and scan commands are designed to be "single run" and exit afte
 
 ### --export FILE
 - Export hint graph as a JSON file with plain names.
+- Exits after finishing.
+- If a scan was specified, the export will run after the scan.
 
 ### --export-raw FILE
 - Export raw hint graph as a JSON file with Archipelago IDs.
 - _Raw Archipelago IDs should only be used for developers_.
+- Exits after finishing.
+- If a scan was specified, the export will run after the scan.
 
 ### --watch FILE
 - Watch the hint graph and export updates to a JSON file.
-- Prevents `--scan` from exiting after finishing.
+- Prevents `--scan` or `--export` from exiting after finishing.
 
 ### --watch-raw FILE
 - Watch the raw hint graph ids and export updates to a JSON file.
 - _Raw Archipelago IDs should only be used for developers_.
-- Prevents `--scan` from exiting after finishing.
+- Prevents `--scan` or `--export-raw` from exiting after finishing.
 
 ### --custom
 - Test the [preset custom hints](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md#custom-hints).
