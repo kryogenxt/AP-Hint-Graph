@@ -1,10 +1,5 @@
 # Hint Scanning Information
-
-## Game Support
-- Accurate hint scanning requires proper Universal Tracker Support.
-- [A few games do state explicit support for UT.](https://archipelago.miraheze.org/wiki/Category:Implementations_with_dedicated_Universal_Tracker_support)
-- Most games *should* generally work out of the box, but a few games may need extra support or YAML configuration.
-- If a game doesn't work properly, check the UT Github or preferably the [UT discord channel](https://discord.com/channels/731205301247803413/1367270230635839539) for support. (Do not bother world devs for support with 3rd party trackers.)
+Please make sure your game is [correctly configured for UT](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/setup.md#game-support) before running any scans.
 
 ## Scan Behavior
 - Scans always search **your sent item** hints to match **your received location** hints.
