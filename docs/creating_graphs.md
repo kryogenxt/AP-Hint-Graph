@@ -69,3 +69,5 @@ Sample JSON graph: (Some empty sections may not appear. This is normal.)
   - Only modify `"next_hints"` to set any hints as post-goal for that player.
 
 Avoid making any changes outside of those sections. If you make any mistakes, just re-export the graph.
+
+For developers and advanced users, [see here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#exported-hint-graph) for additional graph information.
