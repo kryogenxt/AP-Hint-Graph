@@ -159,24 +159,35 @@ class HintManager:
 
         self.all_hints = {}
         """
+        Stores all hints.
         Format: all_hints[hint_node_id]
+        Returns: hint_node
+        """
+
+        self.hints_by_player = {}
+        """
+        Stores all Archipelago hints sent or received by the player.
+        Format: hints_by_player[player_id][hint_node_id]
         Returns: hint_node
         """
 
         self.hints_by_player_item = {}
         """
+        Stores all Archipelago hints sent by the player, sorted by item.
         Format: hints_by_player_item[receiving_player_id][item_id][hint_node_id]
         Returns: hint_node
         """
 
         self.hints_by_player_location = {}
         """
+        Stores all Archipelago hints received by the player, sorted by location.
         Format: hints_by_player_location[finding_player_id][location_id]
         Returns: hint_node
         """
 
         self.player_tuples = {}
         """
+        Stores all player names and IDs.
         Format: player_tuples[player_id]
         Returns: (player_id, player_name)
         """
@@ -192,6 +203,7 @@ class HintManager:
 
             self.add_hint(hint_player)
             self.add_hint(hint_goal)
+            self.hints_by_player[player_id] = {}
             self.hints_by_player_item[player_id] = {}
             self.hints_by_player_location[player_id] = {}
     
@@ -202,6 +214,7 @@ class HintManager:
     def clone_from(self, hm: HintManager) -> None:
         self.all_hints = hm.all_hints.copy()
         self.player_tuples = hm.player_tuples.copy()
+        self.hints_by_player = hm.hints_by_player.copy()
         self.hints_by_player_item = hm.hints_by_player_item.copy()
         self.hints_by_player_location = hm.hints_by_player_location.copy()
 
@@ -218,6 +231,7 @@ class HintManager:
 
     def get_node(self, player_id: int | str, node_id: list | int | str | None = None):
         """ Return a node based on the ID given. If it doesn't exist, create a custom hint. """
+        
         if isinstance(player_id, str):
             player_id = int(player_id)
         
@@ -283,6 +297,7 @@ class HintManager:
                 self.hints_by_player_location[player_id][location_id] = hint_node
             
             self.all_hints[hint_node_id] = hint_node
+            self.hints_by_player[hint_node_id] = hint_node
 
 
     def get_progression_hints(self, player_id: int, only_priority: bool = False) -> Iterator[HintNode]:
