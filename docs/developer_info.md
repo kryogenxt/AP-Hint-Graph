@@ -207,3 +207,36 @@ Sample JSON graph: (Some sections were trimed for space.)
   - Another option is to flag the hint as `Avoid` within any Archipelago text client and re-export the graph.
     - Graph exports skip hints set to Found or Avoid by default.
     - Changing a hint status may need to use [/update_graph](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#update_graph) to force the update before exporting.
+
+## Modifying the Graph Scripts
+For modifying the scripts, the most important things to remember are:
+- Follow the [hint node format](#hint-node-format).
+- Read up on [NetworkX](https://networkx.org/documentation/stable/reference/introduction.html) DiGraphs to manipulate nodes and edges before rendering.
+- Read up on [PyGraphviz](https://pygraphviz.github.io/documentation/stable/index.html) to manipulate the final image rendering.
+- Existing [scripts](https://github.com/kryogenxt/AP-Hint-Graph/tree/main/scripts) and [HintGraph.py](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/HintGraph.py) may provide useful functions.
+
+For simple changes of the nodes and edges in [create_graph.py](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/scripts/create_graph.py), just edit `get_node_label(node)` or `get_edge_label(node)`. <br>
+The default format is:
+```py
+def get_node_label(node) -> str:
+    return """
+    Item @ # ignored if no item exists
+    Location # ignored if no location exists
+    @ Finding_Player
+    """
+
+def get_edge_label(node) -> str:
+    return "Item"
+```
+That format was chosen to be as clear as possible about the items being found or sent from goven locations without adding too much information. It's readable on small and large graphs.
+
+The hint nodes store the following data if you want to add or remove any data from the nodes or edges:
+```py
+hint_nodes[node_id] = {
+    "location": str, # optional for player node, otherwise required
+    "finding_player": str,
+    "receiving_player": str, # optional
+    "item": str, # optional
+    "item_flags": int # optional (bit flag)
+}
+```
