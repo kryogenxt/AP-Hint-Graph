@@ -70,4 +70,4 @@ Sample JSON graph: (Some empty sections may not appear. This is normal.)
 
 Avoid making any changes outside of those sections. If you make any mistakes, just re-export the graph.
 
-For developers and advanced users, [see here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#exported-hint-graph) for additional graph information.
+For developers and advanced users, [see here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#exported-hint-graph) for additional graph information, or [see here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#modifying-the-graph-scripts) for help on modifying the graph scripts.
