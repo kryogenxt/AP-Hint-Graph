@@ -1,9 +1,18 @@
 # AP Hint Graph
 An Archipelago utility for graphing player hint chains using Universal Tracker.
 
-If a hint you've received is locked behind a location that needs an item from a hint you've sent out, AP Hint Graph will graph it for you.
+If a hint you've received is unobtainable, and needs an item from a hint you've sent out, AP Hint Graph will graph it for you.
+If multiple players use this to graph their hints, the hints will be automatically group together and show the hint sequences.
 
-If multiple players use this to graph their hints, you can create hint chains for the whole group.
+<details>
+<summary>Single Graph Example</summary>
+<img width="911" height="152" alt="Single Graph Example" src="https://github.com/user-attachments/assets/96c98ef0-6c7a-48b5-a726-9c65b6e2f350" />
+</details>
+
+<details>
+<summary>Multiworld Graph Example</summary>
+<img width="2878" height="1484" alt="Multiworld Graph Example" src="https://github.com/user-attachments/assets/34506b62-baf4-4d0a-868c-cb6a2c571a2b" />  
+</details>
 
 ## Requirements
 1. [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) version 0.6.2 or greater.
