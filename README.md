@@ -20,9 +20,10 @@ If multiple players use this to graph their hints, you can create hint chains fo
 - Run `/scan_hints` or `/scan_all` to scan your hints.
 - Run `/export [file]` to export the graph as a JSON for external scripts or creating a graph image.
 - For more info, see:
-- [Command Help](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md)
-- [Hint Scan Help](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md)
-- [Creating Graphs](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/creating_graphs.md)
+  - [Command Help](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md)
+  - [Hint Scan Help](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md)
+  - [Creating Graphs](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/creating_graphs.md)
+  - [Developer Info](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md)
 
 ## Credits
 - [Universal Tracker](https://github.com/FarisTheAncient/Archipelago)

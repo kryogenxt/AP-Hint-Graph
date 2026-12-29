@@ -23,3 +23,49 @@ For advanced users, you can also copy the graph class from [HintGraph.py](https:
 - Use `-h` for the full help menu
 - Use `-t` to set an optional graph title
 - Use `-p`, `-r`, or `-c` to remove nodes you don't want to render. (Optional, but can be useful to clean up larger graphs.)
+
+## (Optional) Modifying the Graph JSON
+*For simple graphing, modifying this file is not necessary.*
+
+Sample JSON graph: (Some empty sections may not appear. This is normal.)
+```json
+{
+    "Players": {
+        "1": "Andrew",
+        "2": "Danielle",
+    },
+    "Goal Node": "Go mode",
+    "Player Node": null,
+    "a": {
+        "1": {
+            "412": {
+                "next_hints": ["g_2"],
+                "next_player": "2",
+                "location": "Canyon Merchant",
+                "item": "Simple Key",
+                "item_flags": 1
+            }
+        }
+    },
+    "c": {},
+    "g": {
+        "2": {
+            "next_hints": []
+        }
+    }
+}
+```
+- `"Players"`
+  - These are the names belonging to the player ID. **Do not change the ID numbers.**
+  - Names can be changed to anything. (Social media profile, game name, etc.)
+- `"Goal Node"`
+  - The goal node is what Universal Tracker says the hints are able to unlock.
+  - "Go mode" is the term UT uses, but can be changed if desired.
+- `"Player Node"`
+  - The player node is for hints without assigned locations.
+  - The location is left blank, but can be set if desired.
+- `"g"`
+  - Player goals.
+  - Only modify `"next_hints"` to set any hints as post-goal for that player.
+
+Avoid making any changes outside of those sections. If you make any mistakes, just re-export the graph.
