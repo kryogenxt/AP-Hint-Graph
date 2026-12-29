@@ -60,10 +60,10 @@ Sample JSON graph: (Some empty sections may not appear. This is normal.)
   - Names can be changed to anything. (Social media profile, game name, etc.)
 - `"Goal Node"`
   - The goal node is what Universal Tracker says the hints are able to unlock.
-  - "Go mode" is the term UT uses, but can be changed if desired.
+  - `Go mode` is the term UT uses, but can be changed if desired.
 - `"Player Node"`
   - The player node is for hints without assigned locations.
-  - The location is left blank, but can be set if desired.
+  - By default this only renders a player's name, but a location name can be set if desired.
 - `"g"`
   - Player goals.
   - Only modify `"next_hints"` to set any hints as post-goal for that player.

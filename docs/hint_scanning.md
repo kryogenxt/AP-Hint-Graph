@@ -48,3 +48,5 @@ For now I have a hard-coded list of games with limited support. Future versions 
   - **Hollow Knight**: Cloak, Crystal Heart, and Grubs.
   - **Zelda**: Skulltula & Maiamai
   - **Mario 64**: Power Stars
+
+For developers, see [Developer Info](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#custom-hints) for more info.

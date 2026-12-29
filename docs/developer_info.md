@@ -33,18 +33,18 @@ Externally, graph nodes are exported as:
 ## Custom Hints
 This is currently a beta feature to test custom hint grouping. The current hardcoded hints are [available here](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/hint_scanning.md#custom-hints).
 
-Custom hints are the only locations with string IDs. Integer IDs are vanilla Archipelago hints.
-  - Most custom hints will use the same location and item name. <br> `"Custom Location"`
-  - Custom hints that want to use separate location and item names need to use an array. <br> `["Custom Location", "Custom Item"]`
+Custom hints use strings for location IDs. Integer IDs are vanilla Archipelago locations.
+- Most custom hints will use the same location and item name. <br> `"Custom Location"`
+- Custom hints that want to use separate location and item names need to use an array. <br> `["Custom Location", "Custom Item"]`
 
-In the raw hint graph this will look like:
+In the raw hint graph, all hints together look like this:
 ```json
 {3: [12, 34, "Location 1"]}
-{4: [56, 78, ["Location 2", "Item 2"]]}
+{4: [56, "g", ["Location 2", "Item 2"]]}
 ```
 
 ## Raw Hint Graph
-Values are stored under the key `hint_graphs_{team}` and can be exported using `/export_raw` or `/watch_raw`.
+Values are stored under the key `hint_graphs_{team}` and can be exported using [/export_raw](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#export_raw) or [/watch_raw](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#watch_raw).
 
 Sample value from `hint_graphs_0`:
 <details open>
@@ -90,14 +90,14 @@ Sample value from `hint_graphs_0`:
 ```
 </details>
 
-- Graphs use the ID format mentioned in [Hint Node Format](#Hint-Node-Format)
+- Graphs use the ID format mentioned in [Hint Node Format](#hint-node-format)
 - Only player IDs with available hints will appear.
-- Custom hints use text names to differentiate from vanilla Archipelago hints. See custom hints.
+- Custom hints use text names to differentiate from vanilla Archipelago hints. See [custom hints](#custom-hints).
 - A location of `"g"` is the end goal, or Go mode.
 - An empty array `[]` denotes the sent hints don't unlock any received hints.
 
 ## Exported Hint Graph
-This is the graph with plain names exported from `/export` or `/watch`.
+This is the graph with plain names exported from [/export](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#export) or [/watch](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#watch).
 
 Sample JSON graph: (Some sections were trimed for space.)
 
@@ -182,7 +182,7 @@ Sample JSON graph: (Some sections were trimed for space.)
 ```
 </details>
 
-- Graphs use the ID format mentioned in [Hint Node Format](#Hint-Node-Format)
+- Graphs use the ID format mentioned in [Hint Node Format](#hint-node-format)
 - Missing sections are unused and can be safely ignored.
 - `"Players"` reference the names of the player IDs.
   - Names can be safely changed, but *don't remove or change ID numbers*.
@@ -205,4 +205,5 @@ Sample JSON graph: (Some sections were trimed for space.)
     - Deleting the nodes in NetworkX (after import) is usually a safer option.
     - This also removes the references and avoids a bad lookup.
   - Another option is to flag the hint as `Avoid` within any Archipelago text client and re-export the graph.
-    - The hint graph skips those hints by default.
+    - Graph exports skip hints set to Found or Avoid by default.
+    - Changing a hint status may need to use [/update_graph](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#update_graph) to force the update before exporting.
