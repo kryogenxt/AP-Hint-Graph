@@ -41,8 +41,10 @@ If enabled, a progression item marked as No Priority or Unspecified will be igno
 This is a beta feature I'm working on. It allows grouping multiple hints together for cleaner graphing.
 This is useful if item logic works in pairs or generally unlock locations together.
 The idea is to help visual graph cleanup.
+This can be toggled on or off using [/custom](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/commands.md#custom).
 
-For now I have a hard-coded list of games with limited support. Future versions will remove this and add a proper custom config file.
+
+For now the graph uses a hard-coded list of games with limited support. Future versions will remove the hard-coded list and add a proper custom config file.
 - Current game list:
   - **Pokemon**: HMs & Badges (gen 1-4)
   - **Hollow Knight**: Cloak, Crystal Heart, and Grubs.
@@ -50,3 +52,9 @@ For now I have a hard-coded list of games with limited support. Future versions 
   - **Mario 64**: Power Stars
 
 For developers, see [Developer Info](https://github.com/kryogenxt/AP-Hint-Graph/blob/main/docs/developer_info.md#custom-hints) for more info.
+
+Examples:
+
+<img width="737" height="491" alt="Without Custom Nodes" src="https://github.com/user-attachments/assets/683eb639-2b2d-41e1-8b05-87e37639b20b" />
+
+<img width="899" height="505" alt="With Custom Nodes" src="https://github.com/user-attachments/assets/5c46ffb6-058c-4ebf-8b2e-e07ded094402" />
