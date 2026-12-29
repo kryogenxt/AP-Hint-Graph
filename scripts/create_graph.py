@@ -78,7 +78,7 @@ def create_graph(hints: dict) -> Graph:
     for node_id in list(temp_graph.nodes()):
         node_type = node_id[0]
         if node_type == 'a' and only_progression and hint_nodes[node_id].get("item_flags", 0) & 1 != 1:
-            temp_graph.remove_node(node_id)
+            temp_graph.remove_node_between_nodes(node_id)
         elif node_type == 'p' and remove_player_nodes:
             temp_graph.remove_node(node_id)
         elif node_type == 'c' and remove_custom_nodes:
