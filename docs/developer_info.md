@@ -39,8 +39,8 @@ Custom hints use strings for location IDs. Integer IDs are vanilla Archipelago l
 
 In the raw hint graph, all hints together look like this:
 ```json
-{3: [12, 34, "Location 1"]}
-{4: [56, "g", ["Location 2", "Item 2"]]}
+{"3": [12, 34, "Location 1"]}
+{"4": [56, "g", ["Location 2", "Item 2"]]}
 ```
 
 ## Raw Hint Graph
