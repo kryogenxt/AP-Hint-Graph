@@ -10,5 +10,5 @@
 ## Game Support
 - Accurate hint scanning requires proper Universal Tracker Support.
 - [A few games do state explicit support for UT.](https://archipelago.miraheze.org/wiki/Category:Implementations_with_dedicated_Universal_Tracker_support)
-- Most games *should* generally work out of the box, but a few games may need extra support or YAML configuration.
+- Most games *should* generally work out of the box, but a few games may need extra support or [YAML configuration](https://archipelago.miraheze.org/wiki/Universal_Tracker).
 - If a game doesn't work properly, check the UT Github or preferably the [UT discord channel](https://discord.com/channels/731205301247803413/1367270230635839539) for support. (Do not bother world devs for support with 3rd party trackers.)
