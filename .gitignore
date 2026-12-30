@@ -8,7 +8,5 @@ build/
 # extra files
 *.log
 *.kra
+*.txt
 Makefile
-
-# local version may differ from git version
-archipelago.json
