@@ -1,7 +1,7 @@
 
 from __future__ import annotations
 from collections import Counter, defaultdict
-from typing import Iterator
+from collections.abc import Iterator
 
 import asyncio
 import json
@@ -188,7 +188,7 @@ class GraphBuilder():
         return edge_list
 
 
-    def all_hint_combinations(self, hint_dict: dict[int, List[HintNode]], hint_list: List[str]) -> Iterator[List[HintNode]]:
+    def all_hint_combinations(self, hint_dict: dict[int, list[HintNode]], hint_list: list[str]) -> Iterator[list[HintNode]]:
         """
         Return all combinations of hints for the given progression items. This allows multiple hints for duplicate items to be graphed together.
         """
@@ -552,12 +552,12 @@ class GraphBuilder():
 
     # The manually_collect functions below were pulled from Universal Tracker
     # persist_seed_data() was removed as saving temp changes to config is unnecessary
-    def manually_collect(self, item_names: List[str]):
+    def manually_collect(self, item_names: list[str]):
         self.tracker_core.manual_items.extend(item_names)
         return self.ctx.updateTracker()
 
 
-    def reset_manually_collect(self, old_manual_items: List[str] = []):
+    def reset_manually_collect(self, old_manual_items: list[str] = []):
         """ Optionally pass a list to reset the manual items back to that list. """
 
         self.tracker_core.manual_items = old_manual_items.copy()

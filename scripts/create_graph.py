@@ -87,7 +87,7 @@ def create_graph(hints: dict) -> Graph:
     return temp_graph
 
 
-def load_hints(json_files: List[str]) -> Graph:
+def load_hints(json_files: list[str]) -> Graph:
     """ Load hints from the JSON file into a graph. """
     
     graph_cleaned = Graph()

@@ -74,7 +74,7 @@ class GraphCommandProcessor(TrackerCommandProcessor):
         else:
             logger.info("Specified hints: All")
         
-        def print_hints(hints: List[HintNode]) -> None:
+        def print_hints(hints: list[HintNode]) -> None:
             for hint_node in hints:
                 parts = []
                 self.ctx.json_text.add_text(parts, "    ")

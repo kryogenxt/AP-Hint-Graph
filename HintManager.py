@@ -1,7 +1,7 @@
 
 from __future__ import annotations
 from collections import defaultdict
-from typing import Iterator
+from collections.abc import Iterator
 import json
 
 from BaseClasses import ItemClassification
@@ -231,7 +231,7 @@ class HintManager:
 
     def get_node(self, player_id: int | str, node_id: list | int | str | None = None):
         """ Return a node based on the ID given. If it doesn't exist, create a custom hint. """
-        
+
         if isinstance(player_id, str):
             player_id = int(player_id)
         

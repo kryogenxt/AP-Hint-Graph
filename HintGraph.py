@@ -1,6 +1,6 @@
 
 import networkx as nx
-from typing import Iterator
+from collections.abc import Iterator
 
 
 class HintGraph(nx.DiGraph):
