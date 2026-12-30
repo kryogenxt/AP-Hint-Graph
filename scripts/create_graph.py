@@ -117,6 +117,10 @@ def get_node_label(node) -> str:
     finding_player = hint_nodes[node]["finding_player"]
     
     if item and item != location:
+        # receiving_player = hint_nodes[node].get("receiving_player")
+        # if receiving_player:
+        #     label += f"{receiving_player}'s "
+        
         label += f"{item} @\n"
     
     if location is not None:
@@ -128,11 +132,20 @@ def get_node_label(node) -> str:
 def get_edge_label(node) -> str:
     """ Get edge label for pygraphviz. (Used for item info.) """
     
+    label = ""
+    item = hint_nodes[node].get("item")
+    receiving_player = hint_nodes[node].get("receiving_player")
+
     if node[0] == "g":
-        item = "Post goal"
-    else:
-        item = hint_nodes[node].get("item")
-    return item if item else ""
+        label = "Post goal"
+    
+    elif item:
+        # if receiving_player:
+        #     label = f"{receiving_player}'s "
+        
+        label += item
+    
+    return label
 
 
 def convert_graph_nx_to_pgv(nx_graph: nx.DiGraph, *args, **kwargs) -> pgv.AGraph:
