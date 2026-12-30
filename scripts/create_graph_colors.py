@@ -78,7 +78,7 @@ def create_graph(hints: dict) -> Graph:
     for node_id in list(temp_graph.nodes()):
         node_type = node_id[0]
         if node_type == 'a' and only_progression and hint_nodes[node_id].get("item_flags", 0) & 1 != 1:
-            temp_graph.remove_node(node_id)
+            temp_graph.remove_node_between_nodes(node_id)
         elif node_type == 'p' and remove_player_nodes:
             temp_graph.remove_node(node_id)
         elif node_type == 'c' and remove_custom_nodes:
@@ -87,7 +87,7 @@ def create_graph(hints: dict) -> Graph:
     return temp_graph
 
 
-def load_hints(json_files: List[str]) -> Graph:
+def load_hints(json_files: list[str]) -> Graph:
     """ Load hints from the JSON file into a graph. """
     
     graph_cleaned = Graph()
@@ -117,6 +117,10 @@ def get_node_label(node) -> str:
     finding_player = hint_nodes[node]["finding_player"]
     
     if item and item != location:
+        # receiving_player = hint_nodes[node].get("receiving_player")
+        # if receiving_player:
+        #     label += f"{receiving_player}'s "
+        
         label += f"{item} @\n"
     
     if location is not None:
@@ -128,11 +132,20 @@ def get_node_label(node) -> str:
 def get_edge_label(node) -> str:
     """ Get edge label for pygraphviz. (Used for item info.) """
     
+    label = ""
+    item = hint_nodes[node].get("item")
+    receiving_player = hint_nodes[node].get("receiving_player")
+
     if node[0] == "g":
-        item = "Post goal"
-    else:
-        item = hint_nodes[node].get("item")
-    return item if item else ""
+        label = "Post goal"
+    
+    elif item:
+        # if receiving_player:
+        #     label = f"{receiving_player}'s "
+        
+        label += item
+    
+    return label
 
 
 def convert_graph_nx_to_pgv(nx_graph: nx.DiGraph, *args, **kwargs) -> pgv.AGraph:
