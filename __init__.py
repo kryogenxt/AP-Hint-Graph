@@ -9,7 +9,7 @@ from Utils import tuplize_version, user_path
 
 
 HG_NAME = "AP Hint Graph"
-HG_VERSION = "0.3.0"
+HG_VERSION = "0.3.1"
 HG_VERSION_TUPLE = tuplize_version(HG_VERSION)
 
 HG_KEY = "hint_graph"
