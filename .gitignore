@@ -10,3 +10,5 @@ build/
 *.kra
 Makefile
 
+# local version may differ from git version
+archipelago.json
