@@ -10,7 +10,10 @@ For advanced users, you can also copy the graph class from [HintGraph.py](https:
 
 ## Requirements
 1. A general understanding of running CLI commands.
-2. [PyGraphviz](https://pypi.org/project/pygraphviz/). You're free to use any other graph rendering program, but the instructions for the bundled Python scripts are designed for PyGraphviz.
+2. [NetworkX](https://pypi.org/project/networkx/)
+3. [PyGraphviz](https://pypi.org/project/pygraphviz/)
+
+*The instructions for the bundled Python scripts are designed for NetworkX and PyGraphviz. You're free to use different libraries, but you'll need to manage them yourself.
 
 ## Making the graph
 1. Export the graph from within the apworld using `/export some_name.json` or `/watch some_name.json`. (Replace with your desired filename.)

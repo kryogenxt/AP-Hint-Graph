@@ -17,7 +17,8 @@ If multiple players use this to graph their hints, the hints will be automatical
 ## Requirements
 1. [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) version 0.6.2 or greater.
 2. [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) version 0.3.4 or greater.
-3. (Optional) [PyGraphviz](https://pypi.org/project/pygraphviz/) (used for graph rendering)
+3. (Optional) [NetworkX](https://pypi.org/project/networkx/) (used for graph rendering)
+4. (Optional) [PyGraphviz](https://pypi.org/project/pygraphviz/) (used for graph rendering)
 
 ## Setup
 1. Install Archipelago.
